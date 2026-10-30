@@ -1,6 +1,6 @@
 ---
 name: taschenrechner
-version: 0.5.0
+version: 0.5.1
 description: >
   Funktionstasten des programmierbaren Taschenrechners von AIbex AIOS speichern, anzeigen und
   übernehmen: Belegungen aus der Oberfläche in @Data/app-taschenrechner/funktionstasten.yaml
