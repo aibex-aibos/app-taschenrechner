@@ -1,11 +1,11 @@
 name: app-taschenrechner
-version: 0.5.1
+version: 0.6.0
 type: app
-description: Programmierbarer RPN-Taschenrechner nach dem Vorbild des HP-15C mit lernenden Funktionstasten (Demo-App von AIbex AIOS)
+description: Programmierbarer RPN-Taschenrechner nach dem Vorbild des HP-15C mit lernenden Funktionstasten (Demo-App von AIbex AIBOS)
 requires:
-  aios: ">=0.4,<0.7"
+  aibos: ">=0.7,<0.8"
 depends:
-  skill-memo: "~=6.0"
+  skill-memo: "~=6.1"
 contents:
   skills: [taschenrechner, taschenrechner-gui]
   knowledge: true

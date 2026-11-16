@@ -11,5 +11,5 @@ tiles:
     icon: list
   - title: Funktionstaste zurückspielen
     text: Meine Funktionstasten als Beitrag an den Hub senden
-    prompt: "Run the skill /taschenrechner. Ich möchte meine Funktionstasten mit aios --contribute an das Paket zurückspielen."
+    prompt: "Run the skill /taschenrechner. Ich möchte meine Funktionstasten mit aibos --contribute an das Paket zurückspielen."
     icon: upload

@@ -24,7 +24,7 @@
 <script>
 (function () {
   // RPN after the HP-15C: stack X, Y, Z, T with stack lift (V0.4, memo 51)
-  var saved = {{aios-data funktionstasten.yaml}};
+  var saved = {{aibos-data funktionstasten.yaml}};
   var tiles = (saved && typeof saved === "object") ? saved : {};
   var xEl = document.getElementById("tr-x"), yEl = document.getElementById("tr-y");
   var state = document.getElementById("tr-state"), learnBtn = document.getElementById("tr-learn");

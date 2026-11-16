@@ -1,18 +1,18 @@
 ---
 name: taschenrechner
-version: 0.5.1
+version: 0.6.0
 description: >
-  Funktionstasten des programmierbaren Taschenrechners von AIbex AIOS speichern, anzeigen und
+  Funktionstasten des programmierbaren Taschenrechners von AIbex AIBOS speichern, anzeigen und
   übernehmen: Belegungen aus der Oberfläche in @Data/app-taschenrechner/funktionstasten.yaml
   speichern, eigene und mitgelieferte Funktionstasten zeigen, eine mitgelieferte übernehmen,
   Funktionstasten zurückspielen. Verwenden bei "/taschenrechner", "Funktionstaste speichern",
   "meine Funktionstasten", "mitgelieferte Funktionstasten".
-allowed-tools: Read, Write, Glob, Bash(aios --deploy *), Bash(aios --contribute *)
+allowed-tools: Read, Write, Glob, Bash(aibos --deploy *), Bash(aibos --contribute *)
 ---
 
 # Funktionstasten des Taschenrechners
 
-Ein Skill der Demo-App `app-taschenrechner` von AIbex AIOS (Spec 06, *Demo-App*). Die Oberfläche öffnet `/taschenrechner-gui`.
+Ein Skill der Demo-App `app-taschenrechner` von AIbex AIBOS (Spec 06, *Demo-App*). Die Oberfläche öffnet `/taschenrechner-gui`.
 
 **Arbeitsverzeichnis:** Arbeite im Projekt der Session und wechsle nie mit `cd`.
 
@@ -21,7 +21,7 @@ Ein Skill der Demo-App `app-taschenrechner` von AIbex AIOS (Spec 06, *Demo-App*)
 | Was | Ort |
 |---|---|
 | eigene Funktionstasten | `@Data/app-taschenrechner/funktionstasten.yaml` im Projekt der Session; den Ordner legst du beim ersten Speichern an |
-| mitgelieferte Funktionstasten | `@/@!Package/app-taschenrechner/knowledge/@!Funktionstasten/*.yaml` im Projekt, in dem das Paket geholt ist (das Projekt der Session oder eines darüber; `aios --deploy` zeigt die Pakete) |
+| mitgelieferte Funktionstasten | `@/@!Package/app-taschenrechner/knowledge/@!Funktionstasten/*.yaml` im Projekt, in dem das Paket geholt ist (das Projekt der Session oder eines darüber; `aibos --deploy` zeigt die Pakete) |
 
 `funktionstasten.yaml` hat je Funktionstaste `A` bis `D` einen Eintrag mit `title` und `keys` (Liste der Tasten: `0`–`9`, `.`, `+`, `−`, `×`, `÷`, `CHS`, `ENTER`). Der Rechner arbeitet mit umgekehrter polnischer Notation wie der HP-15C (Stack X, Y, Z, T):
 
@@ -45,4 +45,4 @@ Kommt aus der Oberfläche „Speichere die Funktionstaste <A–D> mit den Tasten
 
 ## Zurückspielen
 
-Für einen Beitrag an das Paket: `aios --contribute @Data/app-taschenrechner/funktionstasten.yaml --to app-taschenrechner` mit `--plan`, Plan zeigen, nach Ja mit `--yes` (Spec 06, *Rückfluss*). Gibt es den Befehl in dieser Version noch nicht, sag das.
+Für einen Beitrag an das Paket: `aibos --contribute @Data/app-taschenrechner/funktionstasten.yaml --to app-taschenrechner` mit `--plan`, Plan zeigen, nach Ja mit `--yes` (Spec 06, *Rückfluss*). Gibt es den Befehl in dieser Version noch nicht, sag das.
